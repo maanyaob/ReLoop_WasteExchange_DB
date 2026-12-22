@@ -1,4 +1,4 @@
-# ♻️ ReLoop: Industrial Waste-to-Resource Exchange
+#  ReLoop: Industrial Waste-to-Resource Exchange
 
 A relational database (MySQL) for a digital marketplace where factories can sell their industrial by-products to other factories that can use them as raw material. For example, textile scraps can become furniture stuffing, foundry slag can become construction aggregate, and used cooking oil can become biofuel.
 
@@ -6,7 +6,7 @@ A relational database (MySQL) for a digital marketplace where factories can sell
 
 ---
 
-## 🧩 The problem
+##  The problem
 
 Many industrial "waste" materials still have value as inputs for other industries, but there's no coordinated way to connect the factories producing them with the factories that need them. That leads to:
 
@@ -19,7 +19,7 @@ ReLoop is the database backbone for a platform that solves this: listings, biddi
 
 ---
 
-## 🗂️ Database design
+##  Database design
 
 **11 tables:** 7 strong entities and 4 weak entities
 
@@ -52,7 +52,7 @@ ReLoop is the database backbone for a platform that solves this: listings, biddi
 
 ---
 
-## 🔍 Queries
+##  Queries
 
 [`queries.sql`](queries.sql) contains 19 queries in four groups:
 
@@ -78,7 +78,7 @@ Screenshots of the other query outputs are in [`docs/query-outputs/`](docs/query
 
 ---
 
-## ▶️ How to run
+## How to run
 
 Requires **MySQL 8.0+**.
 
@@ -92,7 +92,7 @@ Or open the three files in MySQL Workbench and run them in that order.
 
 ---
 
-## 🚀 Future scope
+##  Future scope
 
 - **AI-powered material matching:** recommend buyers for new listings based on past transactions, industry and location
 - **IoT integration:** sensors at factory waste streams update quantities and composition automatically
@@ -102,8 +102,8 @@ Or open the three files in MySQL Workbench and run them in that order.
 
 ---
 
-## 👥 Team
+##  Team
 
-- Maanya Oberoi
-- Aiyana Agrawal
-- Manvi Segan
+- Maanya Oberoi(N144)
+- Aiyana Agrawal(N143)
+- Manvi Segan(N146)
